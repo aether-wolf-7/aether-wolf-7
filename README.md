@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm AetherWolf 👋</h1>
-<h3 align="center">Full-Stack Web Developer — React • Node • .NET • Rails • Python • AI/RAG</h3>
+<h3 align="center">Full-Stack web & Mobile Developer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=aether-wolf-7&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
